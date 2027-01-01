@@ -192,7 +192,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Call of Duty · Updated 2026-12-31 · Shared under the MIT License*
+*Call of Duty · Updated 2027-01-01 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-01*
